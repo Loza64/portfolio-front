@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useMutation } from '@tanstack/react-query'
-import { GitBranch } from 'lucide-react'
+import { GitBranch, LockKeyhole } from 'lucide-react'
 import { toast } from 'react-toastify'
 import { messageService } from '@/api'
 import { WindowDots } from '@/components/ui/WindowDots'
@@ -159,6 +159,11 @@ export default function ContactForm() {
             {...field('message')}
           />
         </Field>
+
+        <p className={styles.form__privacy}>
+          <LockKeyhole size={14} aria-hidden="true" />
+          <span>{t.contact.privacy}</span>
+        </p>
 
         <button
           type="submit"

@@ -73,6 +73,8 @@ export const es = {
     phone: 'Teléfono',
     message: 'Mensaje',
     messagePlaceholder: 'Cuéntame sobre tu proyecto...',
+    privacy:
+      'Uso tus datos solo para responderte. Sin spam ni publicidad; puedes pedirme que los borre cuando quieras.',
     submit: 'Enviar mensaje',
     sending: 'Enviando...',
     sent: 'Mensaje enviado correctamente',

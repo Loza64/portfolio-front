@@ -75,6 +75,8 @@ export const en: Dictionary = {
     phone: 'Phone',
     message: 'Message',
     messagePlaceholder: 'Tell me about your project...',
+    privacy:
+      'I only use your details to reply to you. No spam, no ads; you can ask me to delete them anytime.',
     submit: 'Send message',
     sending: 'Sending...',
     sent: 'Message sent successfully',

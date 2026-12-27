@@ -127,6 +127,7 @@ describe('contenido', () => {
     })
 
     it('en "Todas" pide otra página con nextCursor al llegar al final', async () => {
+      const LAST_ID = '665f1c2ab7e4d3a1c0f9e812'
       const observed: (() => void)[] = []
       vi.stubGlobal(
         'IntersectionObserver',
@@ -146,13 +147,13 @@ describe('contenido', () => {
       const findAll = vi
         .spyOn(technicalSkillService, 'findAll')
         .mockImplementation(({ config } = {}) => {
-          const current = Number(config?.params.page)
+          const current = config?.params.nextCursor ? '2' : '1'
           const { pagination } = page([])
           return Promise.resolve({
-            data: [{ ...base, id: `${current}`, name: `Habilidad ${current}` }],
+            data: [{ ...base, id: current, name: `Habilidad ${current}` }],
             pagination: {
               ...pagination,
-              nextCursor: current < 2 ? `${current + 1}` : '',
+              nextCursor: current === '1' ? LAST_ID : '',
             },
           })
         })
@@ -166,14 +167,14 @@ describe('contenido', () => {
       )
       await box.findByText('Habilidad 1')
       expect(findAll).toHaveBeenLastCalledWith({
-        config: { params: { page: 1, pageSize: 12 } },
+        config: { params: { pageSize: 12 } },
       })
 
       act(() => observed.at(-1)?.())
       await box.findByText('Habilidad 2')
       expect(box.getByText('Habilidad 1')).toBeInTheDocument()
       expect(findAll).toHaveBeenLastCalledWith({
-        config: { params: { page: 2, pageSize: 12 } },
+        config: { params: { pageSize: 12, nextCursor: LAST_ID } },
       })
       expect(observed).toHaveLength(1)
       vi.unstubAllGlobals()

@@ -8,7 +8,7 @@ import type BaseEntity from '@/sdk/model/entities/BaseEntity'
 import type PaginationResponse from '@/sdk/model/response/PaginationResponse'
 
 type QueryData<Entity> = PaginationResponse<Entity>
-type PageParam = { page: number }
+type PageParam = { nextCursor?: string }
 
 interface UseInfiniteFindAllOptions<Entity extends BaseEntity> extends Omit<
   UseInfiniteQueryOptions<
@@ -35,9 +35,9 @@ export function useInfiniteFindAll<Entity extends BaseEntity>({
     queryKey: [...queryKey, 'infinite', JSON.stringify(queryParams)],
     queryFn: ({ pageParam }) =>
       service.findAll({ config: { params: { ...queryParams, ...pageParam } } }),
-    initialPageParam: { page: 1 },
+    initialPageParam: {},
     getNextPageParam: ({ pagination: { nextCursor } }) =>
-      nextCursor ? { page: Number(nextCursor) } : undefined,
+      nextCursor ? { nextCursor } : undefined,
     ...options,
   })
 }
