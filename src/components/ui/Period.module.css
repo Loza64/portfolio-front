@@ -1,0 +1,11 @@
+.period {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.period strong {
+  font-weight: 500;
+  color: var(--green);
+}

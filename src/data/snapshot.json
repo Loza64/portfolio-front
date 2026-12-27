@@ -1,0 +1,2297 @@
+{
+  "projects": [
+    {
+      "id": "6b3050111eae39237c8413c9",
+      "title": "Cybercado",
+      "description": {
+        "es": "Implementé un chat en tiempo real para Cybercado, una aplicación tipo marketplace, con Node.js y WebSockets, archivos adjuntos y vista previa de imágenes.",
+        "en": "I implemented a real-time chat for Cybercado, a marketplace application, with Node.js and WebSockets, file attachments and image previews."
+      },
+      "image": {
+        "id": "6b304ea01eae39237c8413be",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327964/PORTFOLIO/cybercado_ldd1hz.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327964/PORTFOLIO/cybercado_ldd1hz.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "cybercado.png",
+        "width": 1920,
+        "height": 887,
+        "bytes": 260237,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327964/PORTFOLIO/cybercado_ldd1hz.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327964/PORTFOLIO/cybercado_ldd1hz.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:48.023Z",
+        "blurhash": "LMRW6t~qr=xu^,ofIUog?GD*R*t7",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327964/PORTFOLIO/cybercado_ldd1hz.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://www.cybercado.com/"
+      },
+      "from": "2025-05-01",
+      "to": "2025-06-30",
+      "experience": {
+        "id": "6b30492b1eae39237c8413ba",
+        "title": {
+          "es": "Web Developer · BetaCode",
+          "en": "Web Developer · BetaCode"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:05.000Z"
+    },
+    {
+      "id": "6b3050111eae39237c8413c8",
+      "title": "SEMIC",
+      "description": {
+        "es": "Sistema de gestión de reportes para Ingeniería SEMIC, desarrollado con Vue.js. Los formularios se generan a partir de definiciones JSON, lo que permite agregar y adaptar reportes sin modificar el código fuente.",
+        "en": "Report management system for Ingeniería SEMIC, developed with Vue.js. Forms are generated from JSON definitions, which makes it possible to add and adapt reports without modifying the source code."
+      },
+      "image": {
+        "id": "6b304ea21eae39237c8413c0",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327967/PORTFOLIO/semic_arixqp.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327967/PORTFOLIO/semic_arixqp.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "semic.png",
+        "width": 1918,
+        "height": 1017,
+        "bytes": 498382,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327967/PORTFOLIO/semic_arixqp.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327967/PORTFOLIO/semic_arixqp.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:50.664Z",
+        "blurhash": "LAQ0XJ~qIW~p00M{IVM{00M{xtM{",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327967/PORTFOLIO/semic_arixqp.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://drive.google.com/file/d/1HCNt2393--dYu_w0Y-d7HQi-U4XecedU/view?usp=drive_link"
+      },
+      "from": "2025-08-01",
+      "to": "2025-09-30",
+      "experience": {
+        "id": "6b30492b1eae39237c8413ba",
+        "title": {
+          "es": "Web Developer · BetaCode",
+          "en": "Web Developer · BetaCode"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:04.000Z"
+    },
+    {
+      "id": "6b3050111eae39237c8413c7",
+      "title": "Tash",
+      "description": {
+        "es": "Red social internacional orientada al comercio. Construí interfaces con React y TypeScript e implementé un módulo de búsqueda geoespacial basado en mapas, que permite descubrir vendedores y publicaciones por proximidad.",
+        "en": "International commerce-oriented social network. I built interfaces with React and TypeScript and implemented a map-based geospatial search module that lets users discover sellers and posts by proximity."
+      },
+      "image": {
+        "id": "6b304ea31eae39237c8413c1",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327968/PORTFOLIO/tash_dv2hlm.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327968/PORTFOLIO/tash_dv2hlm.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "tash.png",
+        "width": 1917,
+        "height": 867,
+        "bytes": 124061,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327968/PORTFOLIO/tash_dv2hlm.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327968/PORTFOLIO/tash_dv2hlm.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:51.701Z",
+        "blurhash": "L02$Kn~q?c%L-=%Nt7o0s8xCniWC",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327968/PORTFOLIO/tash_dv2hlm.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://develop.exploretash.app/activity"
+      },
+      "from": "2026-01-01",
+      "to": "2026-05-31",
+      "experience": {
+        "id": "6b30492b1eae39237c8413ba",
+        "title": {
+          "es": "Web Developer · BetaCode",
+          "en": "Web Developer · BetaCode"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:03.000Z"
+    },
+    {
+      "id": "6b3050111eae39237c8413c6",
+      "title": "YupiTrips",
+      "description": {
+        "es": "Construí la interfaz con React y el backend con Strapi, con un algoritmo de ordenación automática de paquetes en múltiples puntos del mapa y un sistema de seguimiento de envíos en tiempo real, para mejorar la eficiencia operativa y la visibilidad logística.",
+        "en": "I built the interface with React and the backend with Strapi, with an algorithm that automatically orders packages across multiple map points and a real-time shipment tracking system, to improve operational efficiency and logistics visibility."
+      },
+      "image": {
+        "id": "6b304ea81eae39237c8413c3",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327972/PORTFOLIO/yupitrips_nmekr2.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327972/PORTFOLIO/yupitrips_nmekr2.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "yupitrips.png",
+        "width": 1907,
+        "height": 842,
+        "bytes": 1150089,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327972/PORTFOLIO/yupitrips_nmekr2.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327972/PORTFOLIO/yupitrips_nmekr2.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:56.154Z",
+        "blurhash": "LPRfkC.8ogxu_NRjR*oe-;ada_xt",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327972/PORTFOLIO/yupitrips_nmekr2.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://drive.google.com/file/d/105FIBAy77Hh1cycRGGTUG3Hr3teTmf00/view?usp=drive_link"
+      },
+      "from": "2025-06-01",
+      "to": "2025-12-31",
+      "experience": {
+        "id": "6b30492b1eae39237c8413ba",
+        "title": {
+          "es": "Web Developer · BetaCode",
+          "en": "Web Developer · BetaCode"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:02.000Z"
+    },
+    {
+      "id": "6b3050111eae39237c8413c5",
+      "title": "YupiMaps",
+      "description": {
+        "es": "Desarrollé la plataforma web de YupiMaps con React: mapas interactivos, geolocalización precisa y estandarización de direcciones postales para el mercado centroamericano. Integré APIs de terceros para mostrar tráfico y ubicación en tiempo real.",
+        "en": "I developed the YupiMaps web platform with React: interactive maps, precise geolocation and postal address standardization for the Central American market. I integrated third-party APIs to show traffic and location in real time."
+      },
+      "image": {
+        "id": "6b304ea61eae39237c8413c2",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327970/PORTFOLIO/yupimaps_wubepg.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327970/PORTFOLIO/yupimaps_wubepg.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "yupimaps.png",
+        "width": 1920,
+        "height": 1040,
+        "bytes": 2049784,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327970/PORTFOLIO/yupimaps_wubepg.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327970/PORTFOLIO/yupimaps_wubepg.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:54.060Z",
+        "blurhash": "LBN1V|yV1G.702ks^-a+00w}V;$l",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327970/PORTFOLIO/yupimaps_wubepg.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://www.map.yupimaps.com/"
+      },
+      "from": "2025-06-01",
+      "to": "2025-12-31",
+      "experience": {
+        "id": "6b30492b1eae39237c8413ba",
+        "title": {
+          "es": "Web Developer · BetaCode",
+          "en": "Web Developer · BetaCode"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:01.000Z"
+    },
+    {
+      "id": "6b3050111eae39237c8413c4",
+      "title": "Fundación Quintanilla Amaya",
+      "description": {
+        "es": "Dashboard administrativo para una organización enfocada en salud, educación, integración social y cuidado del medio ambiente. El backend, en NestJS y PostgreSQL, tiene una arquitectura modular con 26 módulos de dominio, autenticación JWT, control de acceso por roles y permisos (RBAC) y despliegue en contenedores con Docker.",
+        "en": "Admin dashboard for an organization focused on health, education, social integration and environmental care. The backend, built with NestJS and PostgreSQL, has a modular architecture with 26 domain modules, JWT authentication, role and permission-based access control (RBAC) and containerized deployment with Docker."
+      },
+      "image": {
+        "id": "6b304ea11eae39237c8413bf",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798327965/PORTFOLIO/fundacion-q-a_bimiea.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798327965/PORTFOLIO/fundacion-q-a_bimiea.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "fundacion-q-a.png",
+        "width": 1917,
+        "height": 1012,
+        "bytes": 203276,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327965/PORTFOLIO/fundacion-q-a_bimiea.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798327965/PORTFOLIO/fundacion-q-a_bimiea.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-26T23:32:49.101Z",
+        "blurhash": "LBPQHV_MD%%y4TD*WXrx00bpt6NF",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798327965/PORTFOLIO/fundacion-q-a_bimiea.png"
+      },
+      "links": {
+        "github": null,
+        "app": "https://fundacionqa-admin.vercel.app"
+      },
+      "from": "2026-05-01",
+      "to": "2026-07-31",
+      "experience": {
+        "id": "6b3049801eae39237c8413bc",
+        "title": {
+          "es": "Full Stack Developer (horas sociales) · Fundación Quintanilla Amaya",
+          "en": "Full Stack Developer (community service) · Fundación Quintanilla Amaya"
+        }
+      },
+      "createdAt": "2026-12-26T23:39:00.000Z"
+    }
+  ],
+  "technical": [
+    {
+      "id": "6b30538ebc75a9e32b5a7a2d",
+      "name": "NestJS",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 90,
+      "image": {
+        "id": "6b30572470e520cedcf0ed2d",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "nestjs.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 50664,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:08.392Z",
+        "blurhash": "LE4E{BW|Q8o,l7o|k7btQRjPaHkY",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330144/PORTFOLIO/nestjs_ou0olt.png"
+      },
+      "createdAt": "2026-12-26T23:59:59.000Z"
+    },
+    {
+      "id": "6b30538ebc75a9e32b5a7a2c",
+      "name": "Node.js",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 95,
+      "image": {
+        "id": "6b30572670e520cedcf0ed2e",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "nodejs.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 40600,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:10.599Z",
+        "blurhash": "LB4#h1lWQ8jik=k8afbEQ8Z^VVaS",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330146/PORTFOLIO/nodejs_hmyr7g.png"
+      },
+      "createdAt": "2026-12-26T23:59:58.000Z"
+    },
+    {
+      "id": "6b30538ebc75a9e32b5a7a2b",
+      "name": "Express",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b30572070e520cedcf0ed2a",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330140/PORTFOLIO/express_ljz03v.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330140/PORTFOLIO/express_ljz03v.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "express.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 27113,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330140/PORTFOLIO/express_ljz03v.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330140/PORTFOLIO/express_ljz03v.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:04.099Z",
+        "blurhash": "L632CMpzV:akk?iwkVkEL#e4kGVC",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330140/PORTFOLIO/express_ljz03v.png"
+      },
+      "createdAt": "2026-12-26T23:59:57.000Z"
+    },
+    {
+      "id": "6b30538ebc75a9e32b5a7a2a",
+      "name": "Java",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 90,
+      "image": {
+        "id": "6b30572170e520cedcf0ed2b",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330142/PORTFOLIO/java_kmwbvo.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330142/PORTFOLIO/java_kmwbvo.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "java.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 29522,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330142/PORTFOLIO/java_kmwbvo.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330142/PORTFOLIO/java_kmwbvo.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:05.437Z",
+        "blurhash": "L93no0k^L#apVraAU]jDU]j4Z$W9",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330142/PORTFOLIO/java_kmwbvo.png"
+      },
+      "createdAt": "2026-12-26T23:59:56.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a29",
+      "name": "Spring Boot",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b30572a70e520cedcf0ed30",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330150/PORTFOLIO/spring-boot_yyjzhe.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330150/PORTFOLIO/spring-boot_yyjzhe.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "spring-boot.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 54280,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330150/PORTFOLIO/spring-boot_yyjzhe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330150/PORTFOLIO/spring-boot_yyjzhe.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:14.056Z",
+        "blurhash": "LB4O.nlDQ8j7krfgf6fRQkegUba7",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330150/PORTFOLIO/spring-boot_yyjzhe.png"
+      },
+      "createdAt": "2026-12-26T23:59:55.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a28",
+      "name": ".NET Core",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 60,
+      "image": {
+        "id": "6b30571f70e520cedcf0ed29",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330139/PORTFOLIO/dotnet_xjaitg.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330139/PORTFOLIO/dotnet_xjaitg.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "dotnet.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21861,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330139/PORTFOLIO/dotnet_xjaitg.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330139/PORTFOLIO/dotnet_xjaitg.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:03.011Z",
+        "blurhash": "L931j;c0VEbyg6acfAerL#egpIjV",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330139/PORTFOLIO/dotnet_xjaitg.png"
+      },
+      "createdAt": "2026-12-26T23:59:54.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a27",
+      "name": "Python",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 60,
+      "image": {
+        "id": "6b30572870e520cedcf0ed2f",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330148/PORTFOLIO/python_llspcq.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330148/PORTFOLIO/python_llspcq.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "python.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 55900,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330148/PORTFOLIO/python_llspcq.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330148/PORTFOLIO/python_llspcq.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:12.415Z",
+        "blurhash": "LC4YTHlDQ8jikqk9jFayQ8egVDaQ",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330148/PORTFOLIO/python_llspcq.png"
+      },
+      "createdAt": "2026-12-26T23:59:53.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a26",
+      "name": "Strapi",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b30572b70e520cedcf0ed31",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "strapi.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 65401,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:15.571Z",
+        "blurhash": "LC4~E?lpV[kskrfzf7j@VrfVZ~bJ",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330151/PORTFOLIO/strapi_udgmld.png"
+      },
+      "createdAt": "2026-12-26T23:59:52.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a25",
+      "name": "WebSockets",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a00",
+        "name": {
+          "es": "Backend",
+          "en": "Backend"
+        },
+        "icon": "server",
+        "order": 1,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 90,
+      "image": {
+        "id": "6b30572c70e520cedcf0ed32",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "websockets.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 37138,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:16.607Z",
+        "blurhash": "L83_%blWZgkZkZavaxk=o?j5Uui;",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330153/PORTFOLIO/websockets_hyxsev.png"
+      },
+      "createdAt": "2026-12-26T23:59:51.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a24",
+      "name": "JavaScript",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b30572270e520cedcf0ed2c",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330143/PORTFOLIO/javascript_ono099.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330143/PORTFOLIO/javascript_ono099.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "javascript.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 68048,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330143/PORTFOLIO/javascript_ono099.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330143/PORTFOLIO/javascript_ono099.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:09:06.949Z",
+        "blurhash": "LC4=wUlpaMkrpJbCadflVYaQe-kD",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330143/PORTFOLIO/javascript_ono099.png"
+      },
+      "createdAt": "2026-12-26T23:59:50.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a23",
+      "name": "TypeScript",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b30577a70e520cedcf0ed3b",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "typescript.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 64887,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:34.253Z",
+        "blurhash": "LB4=qGlpa1k?pdffaef9Z~akaKe=",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330230/PORTFOLIO/typescript_xoj4az.png"
+      },
+      "createdAt": "2026-12-26T23:59:49.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a22",
+      "name": "React",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b30577570e520cedcf0ed37",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "react.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 44799,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:29.069Z",
+        "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+      },
+      "createdAt": "2026-12-26T23:59:48.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a21",
+      "name": "Angular",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 85,
+      "image": {
+        "id": "6b30577070e520cedcf0ed33",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330221/PORTFOLIO/angular_jfeb4b.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330221/PORTFOLIO/angular_jfeb4b.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "angular.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 37677,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330221/PORTFOLIO/angular_jfeb4b.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330221/PORTFOLIO/angular_jfeb4b.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:24.839Z",
+        "blurhash": "LA3_%dlWU^kZu6f]u5kWZ2i:VCaA",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330221/PORTFOLIO/angular_jfeb4b.png"
+      },
+      "createdAt": "2026-12-26T23:59:47.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a20",
+      "name": "Vue.js",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 70,
+      "image": {
+        "id": "6b30577b70e520cedcf0ed3c",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "vuejs.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 35345,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:35.482Z",
+        "blurhash": "LM3eQ1kfU]jMuPf^kXkDZ~fOk=k7",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330232/PORTFOLIO/vuejs_r6rkrc.png"
+      },
+      "createdAt": "2026-12-26T23:59:46.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1f",
+      "name": "Tailwind CSS",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a01",
+        "name": {
+          "es": "Frontend",
+          "en": "Frontend"
+        },
+        "icon": "laptop",
+        "order": 2,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b30577870e520cedcf0ed3a",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330229/PORTFOLIO/tailwindcss_waaprv.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330229/PORTFOLIO/tailwindcss_waaprv.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "tailwindcss.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 28405,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330229/PORTFOLIO/tailwindcss_waaprv.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330229/PORTFOLIO/tailwindcss_waaprv.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:32.854Z",
+        "blurhash": "L631~{k^L#aCkbZfaRa$L#Z^pdfw",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330229/PORTFOLIO/tailwindcss_waaprv.png"
+      },
+      "createdAt": "2026-12-26T23:59:45.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1e",
+      "name": "PostgreSQL",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 90,
+      "image": {
+        "id": "6b30577370e520cedcf0ed36",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "postgresql.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 38284,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:27.614Z",
+        "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+      },
+      "createdAt": "2026-12-26T23:59:44.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1d",
+      "name": "SQL Server",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b30577670e520cedcf0ed38",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330226/PORTFOLIO/sql-server_yjmuvb.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330226/PORTFOLIO/sql-server_yjmuvb.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "sql-server.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 40165,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330226/PORTFOLIO/sql-server_yjmuvb.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330226/PORTFOLIO/sql-server_yjmuvb.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:30.195Z",
+        "blurhash": "LD3.P1k^Q8i;o}fPayf8VVfqV;aM",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330226/PORTFOLIO/sql-server_yjmuvb.png"
+      },
+      "createdAt": "2026-12-26T23:59:43.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1c",
+      "name": "Oracle",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 50,
+      "image": {
+        "id": "6b30577270e520cedcf0ed35",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330223/PORTFOLIO/oracle_xsdckq.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330223/PORTFOLIO/oracle_xsdckq.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "oracle.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 32668,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330223/PORTFOLIO/oracle_xsdckq.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330223/PORTFOLIO/oracle_xsdckq.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:26.746Z",
+        "blurhash": "LC44]7k^iIj}g4k8fjazQRj7Z3a2",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330223/PORTFOLIO/oracle_xsdckq.png"
+      },
+      "createdAt": "2026-12-26T23:59:42.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1b",
+      "name": "MongoDB",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 85,
+      "image": {
+        "id": "6b30577170e520cedcf0ed34",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330222/PORTFOLIO/mongodb_o0anup.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330222/PORTFOLIO/mongodb_o0anup.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "mongodb.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 29618,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330222/PORTFOLIO/mongodb_o0anup.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330222/PORTFOLIO/mongodb_o0anup.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:25.837Z",
+        "blurhash": "L62*t|k}HXZbl9kSZ~ajQ8evp{bS",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330222/PORTFOLIO/mongodb_o0anup.png"
+      },
+      "createdAt": "2026-12-26T23:59:41.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a1a",
+      "name": "Supabase",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b30577870e520cedcf0ed39",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330227/PORTFOLIO/supabase_ynf9rl.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330227/PORTFOLIO/supabase_ynf9rl.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "supabase.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 38381,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330227/PORTFOLIO/supabase_ynf9rl.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330227/PORTFOLIO/supabase_ynf9rl.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:10:32.090Z",
+        "blurhash": "LC3U.lk^Q8exkkpHj_U^Q8ega0aI",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330227/PORTFOLIO/supabase_ynf9rl.png"
+      },
+      "createdAt": "2026-12-26T23:59:40.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a19",
+      "name": "Redis",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b3057b170e520cedcf0ed44",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330286/PORTFOLIO/redis_c5gquc.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330286/PORTFOLIO/redis_c5gquc.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "redis.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 52914,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330286/PORTFOLIO/redis_c5gquc.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330286/PORTFOLIO/redis_c5gquc.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:29.742Z",
+        "blurhash": "LE4YD#gmQRkvkDf5Z%Z*U[kGbTkr",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330286/PORTFOLIO/redis_c5gquc.png"
+      },
+      "createdAt": "2026-12-26T23:59:39.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a18",
+      "name": "TypeORM",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b3057b370e520cedcf0ed46",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330288/PORTFOLIO/typeorm_sevllb.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330288/PORTFOLIO/typeorm_sevllb.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "typeorm.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 31633,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330288/PORTFOLIO/typeorm_sevllb.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330288/PORTFOLIO/typeorm_sevllb.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:31.668Z",
+        "blurhash": "L93el$lpaRa7kYkQbIawUbaBpckE",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330288/PORTFOLIO/typeorm_sevllb.png"
+      },
+      "createdAt": "2026-12-26T23:59:38.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a17",
+      "name": "Prisma",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b3057af70e520cedcf0ed42",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330284/PORTFOLIO/prisma_j4s8nc.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330284/PORTFOLIO/prisma_j4s8nc.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "prisma.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 35084,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330284/PORTFOLIO/prisma_j4s8nc.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330284/PORTFOLIO/prisma_j4s8nc.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:27.211Z",
+        "blurhash": "L63UyGp|L#U?QleeZMg2Q8Z?VDk6",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330284/PORTFOLIO/prisma_j4s8nc.png"
+      },
+      "createdAt": "2026-12-26T23:59:37.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a16",
+      "name": "JPA / Hibernate",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b3057ab70e520cedcf0ed3f",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330280/PORTFOLIO/hibernate_enlbnn.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330280/PORTFOLIO/hibernate_enlbnn.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "hibernate.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 48863,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330280/PORTFOLIO/hibernate_enlbnn.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330280/PORTFOLIO/hibernate_enlbnn.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:23.707Z",
+        "blurhash": "LC3_]:k^Q8j7kypxf{aJVCjhVDaK",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330280/PORTFOLIO/hibernate_enlbnn.png"
+      },
+      "createdAt": "2026-12-26T23:59:36.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a15",
+      "name": "SQLAlchemy",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a02",
+        "name": {
+          "es": "Base de datos",
+          "en": "Databases"
+        },
+        "icon": "database",
+        "order": 3,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b3057b270e520cedcf0ed45",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330287/PORTFOLIO/sqlalchemy_ufis6f.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330287/PORTFOLIO/sqlalchemy_ufis6f.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "sqlalchemy.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 22598,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330287/PORTFOLIO/sqlalchemy_ufis6f.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330287/PORTFOLIO/sqlalchemy_ufis6f.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:30.514Z",
+        "blurhash": "L82H?akwVXaPk=fgkCfkL#Z^kqfz",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330287/PORTFOLIO/sqlalchemy_ufis6f.png"
+      },
+      "createdAt": "2026-12-26T23:59:35.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a14",
+      "name": "RabbitMQ",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a03",
+        "name": {
+          "es": "Mensajería",
+          "en": "Messaging"
+        },
+        "icon": "messages-square",
+        "order": 4,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b3057b070e520cedcf0ed43",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330284/PORTFOLIO/rabbitmq_tgf2nc.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330284/PORTFOLIO/rabbitmq_tgf2nc.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "rabbitmq.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 55550,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330284/PORTFOLIO/rabbitmq_tgf2nc.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330284/PORTFOLIO/rabbitmq_tgf2nc.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:28.498Z",
+        "blurhash": "LG4h;%p|VpkZVBp2aubIVBkHf3f5",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330284/PORTFOLIO/rabbitmq_tgf2nc.png"
+      },
+      "createdAt": "2026-12-26T23:59:34.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a13",
+      "name": "Apache Kafka",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a03",
+        "name": {
+          "es": "Mensajería",
+          "en": "Messaging"
+        },
+        "icon": "messages-square",
+        "order": 4,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 80,
+      "image": {
+        "id": "6b3057ad70e520cedcf0ed40",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330281/PORTFOLIO/kafka_wahde7.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330281/PORTFOLIO/kafka_wahde7.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "kafka.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 35497,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330281/PORTFOLIO/kafka_wahde7.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330281/PORTFOLIO/kafka_wahde7.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:25.120Z",
+        "blurhash": "L73nr7p#L#QQo~bXaKjcUutUpJQ+",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330281/PORTFOLIO/kafka_wahde7.png"
+      },
+      "createdAt": "2026-12-26T23:59:33.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a12",
+      "name": "Docker",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b3057a970e520cedcf0ed3d",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330278/PORTFOLIO/docker_jwwryh.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330278/PORTFOLIO/docker_jwwryh.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "docker.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 38620,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330278/PORTFOLIO/docker_jwwryh.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330278/PORTFOLIO/docker_jwwryh.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:21.341Z",
+        "blurhash": "LA3xbZp|Q8eKa7Z~a%f4L#ZwkYaH",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330278/PORTFOLIO/docker_jwwryh.png"
+      },
+      "createdAt": "2026-12-26T23:59:32.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a11",
+      "name": "Nginx",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057ae70e520cedcf0ed41",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330282/PORTFOLIO/nginx_q3xkkw.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330282/PORTFOLIO/nginx_q3xkkw.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "nginx.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 47494,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330282/PORTFOLIO/nginx_q3xkkw.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330282/PORTFOLIO/nginx_q3xkkw.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:26.294Z",
+        "blurhash": "L94E{5lDQ8j7k=fge.kAQ8egVWa$",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330282/PORTFOLIO/nginx_q3xkkw.png"
+      },
+      "createdAt": "2026-12-26T23:59:31.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a10",
+      "name": "GitHub Actions",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057aa70e520cedcf0ed3e",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330279/PORTFOLIO/github-actions_ql4aik.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330279/PORTFOLIO/github-actions_ql4aik.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "github-actions.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 43039,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330279/PORTFOLIO/github-actions_ql4aik.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330279/PORTFOLIO/github-actions_ql4aik.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:11:22.443Z",
+        "blurhash": "LE3.3PlDVaVaW4p{l6bCVBktgKf#",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330279/PORTFOLIO/github-actions_ql4aik.png"
+      },
+      "createdAt": "2026-12-26T23:59:30.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0f",
+      "name": "GitLab CI/CD",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057dc70e520cedcf0ed49",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330329/PORTFOLIO/gitlab_a8wm9b.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330329/PORTFOLIO/gitlab_a8wm9b.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "gitlab.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 49574,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330329/PORTFOLIO/gitlab_a8wm9b.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330329/PORTFOLIO/gitlab_a8wm9b.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:12.909Z",
+        "blurhash": "LA45gtlWUuk0krf]p_kpL#egj;aO",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330329/PORTFOLIO/gitlab_a8wm9b.png"
+      },
+      "createdAt": "2026-12-26T23:59:29.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0e",
+      "name": "Vercel",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057e370e520cedcf0ed4e",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330335/PORTFOLIO/vercel_d7fu0a.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330335/PORTFOLIO/vercel_d7fu0a.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "vercel.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 39616,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330335/PORTFOLIO/vercel_d7fu0a.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330335/PORTFOLIO/vercel_d7fu0a.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:19.071Z",
+        "blurhash": "L83n@,lDL#ezL#egZhaIUbe?p{kN",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330335/PORTFOLIO/vercel_d7fu0a.png"
+      },
+      "createdAt": "2026-12-26T23:59:28.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0d",
+      "name": "Git",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": 100,
+      "image": {
+        "id": "6b3057db70e520cedcf0ed48",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330328/PORTFOLIO/git_zpftqy.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330328/PORTFOLIO/git_zpftqy.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "git.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 44960,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330328/PORTFOLIO/git_zpftqy.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330328/PORTFOLIO/git_zpftqy.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:11.691Z",
+        "blurhash": "LC3oAZk^Q8Z[krf#aee;Q8aDZzac",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330328/PORTFOLIO/git_zpftqy.png"
+      },
+      "createdAt": "2026-12-26T23:59:27.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0c",
+      "name": "AWS",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a04",
+        "name": {
+          "es": "DevOps",
+          "en": "DevOps"
+        },
+        "icon": "cloud",
+        "order": 5,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057da70e520cedcf0ed47",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330327/PORTFOLIO/aws_yqmhjx.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330327/PORTFOLIO/aws_yqmhjx.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "aws.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 33362,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330327/PORTFOLIO/aws_yqmhjx.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330327/PORTFOLIO/aws_yqmhjx.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:10.521Z",
+        "blurhash": "LA3eWFcJWAj{pbbCb[j]Q8Z^Z$i{",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330327/PORTFOLIO/aws_yqmhjx.png"
+      },
+      "createdAt": "2026-12-26T23:59:26.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0b",
+      "name": "Jest",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057de70e520cedcf0ed4a",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330330/PORTFOLIO/jest_ptvi1z.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330330/PORTFOLIO/jest_ptvi1z.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "jest.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 43068,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330330/PORTFOLIO/jest_ptvi1z.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330330/PORTFOLIO/jest_ptvi1z.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:14.117Z",
+        "blurhash": "L945XVlDQ8aoV,UuZlj_UbewaPem",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330330/PORTFOLIO/jest_ptvi1z.png"
+      },
+      "createdAt": "2026-12-26T23:59:25.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a0a",
+      "name": "Vitest",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057e470e520cedcf0ed4f",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330336/PORTFOLIO/vitest_anwkhp.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330336/PORTFOLIO/vitest_anwkhp.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "vitest.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 43601,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330336/PORTFOLIO/vitest_anwkhp.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330336/PORTFOLIO/vitest_anwkhp.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:20.071Z",
+        "blurhash": "LI3_wHphU[p1p3VVo#pcUyVEkGaJ",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330336/PORTFOLIO/vitest_anwkhp.png"
+      },
+      "createdAt": "2026-12-26T23:59:24.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a09",
+      "name": "JUnit / Mockito",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057df70e520cedcf0ed4b",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330331/PORTFOLIO/junit_jfy1cm.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330331/PORTFOLIO/junit_jfy1cm.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "junit.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57763,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330331/PORTFOLIO/junit_jfy1cm.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330331/PORTFOLIO/junit_jfy1cm.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:15.287Z",
+        "blurhash": "LB4rbllDUukckradaekDUuZ]U]ev",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330331/PORTFOLIO/junit_jfy1cm.png"
+      },
+      "createdAt": "2026-12-26T23:59:23.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a08",
+      "name": "xUnit",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057e470e520cedcf0ed50",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330337/PORTFOLIO/xunit_pachta.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330337/PORTFOLIO/xunit_pachta.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "xunit.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21861,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330337/PORTFOLIO/xunit_pachta.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330337/PORTFOLIO/xunit_pachta.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:20.930Z",
+        "blurhash": "L931j;c0VEbyg6acfAerL#egpIjV",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330337/PORTFOLIO/xunit_pachta.png"
+      },
+      "createdAt": "2026-12-26T23:59:22.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a07",
+      "name": "Playwright",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057e070e520cedcf0ed4c",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330333/PORTFOLIO/playwright_n4tgli.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330333/PORTFOLIO/playwright_n4tgli.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "playwright.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 27112,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330333/PORTFOLIO/playwright_n4tgli.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330333/PORTFOLIO/playwright_n4tgli.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:16.419Z",
+        "blurhash": "L73BU6pPL#UpkXf5aKf9L#k]u5Vn",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330333/PORTFOLIO/playwright_n4tgli.png"
+      },
+      "createdAt": "2026-12-26T23:59:21.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a06",
+      "name": "Postman",
+      "category": {
+        "id": "6b30538dbc75a9e32b5a7a05",
+        "name": {
+          "es": "Testing",
+          "en": "Testing"
+        },
+        "icon": "test-tube-diagonal",
+        "order": 6,
+        "createdAt": "2026-12-26T23:59:00.000Z"
+      },
+      "percentage": null,
+      "image": {
+        "id": "6b3057e170e520cedcf0ed4d",
+        "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330334/PORTFOLIO/postman_yrlt84.png",
+        "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330334/PORTFOLIO/postman_yrlt84.png",
+        "resourceType": "image",
+        "format": "png",
+        "originalFilename": "postman.png",
+        "width": 256,
+        "height": 256,
+        "bytes": 64488,
+        "tags": [
+          "proyectos",
+          "portada"
+        ],
+        "eager": [
+          {
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330334/PORTFOLIO/postman_yrlt84.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330334/PORTFOLIO/postman_yrlt84.png",
+            "width": 400,
+            "height": 400
+          }
+        ],
+        "createdAt": "2026-12-27T00:12:17.943Z",
+        "blurhash": "LC4=j{lDQ8jQgNf#bGaKUuefVCeu",
+        "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330334/PORTFOLIO/postman_yrlt84.png"
+      },
+      "createdAt": "2026-12-26T23:59:20.000Z"
+    }
+  ],
+  "professional": [
+    {
+      "id": "6b305ca082505669b3a11b49",
+      "name": {
+        "es": "Metodología Scrum",
+        "en": "Scrum methodology"
+      },
+      "icon": "clipboard-list",
+      "createdAt": "2026-12-27T00:32:32.762Z"
+    },
+    {
+      "id": "6a5286111d90421e985acc8f",
+      "name": {
+        "es": "Ética de trabajo",
+        "en": "Work ethic"
+      },
+      "icon": "handshake",
+      "createdAt": "2026-07-11T18:06:09.344Z"
+    },
+    {
+      "id": "6a5285e91d90421e985acc88",
+      "name": {
+        "es": "Curiosidad técnica",
+        "en": "Technical curiosity"
+      },
+      "icon": "search",
+      "createdAt": "2026-07-11T18:05:29.877Z"
+    },
+    {
+      "id": "6a5285b71d90421e985acc81",
+      "name": {
+        "es": "Mentalidad de mejora continua",
+        "en": "Continuous improvement mindset"
+      },
+      "icon": "chart-line",
+      "createdAt": "2026-07-11T18:04:39.743Z"
+    },
+    {
+      "id": "6a5285961d90421e985acc7a",
+      "name": {
+        "es": "Resiliencia",
+        "en": "Resilience"
+      },
+      "icon": "shield-check",
+      "createdAt": "2026-07-11T18:04:06.210Z"
+    },
+    {
+      "id": "6a52855c1d90421e985acc73",
+      "name": {
+        "es": "Comunicación efectiva",
+        "en": "Effective communication"
+      },
+      "icon": "messages-square",
+      "createdAt": "2026-07-11T18:03:08.765Z"
+    },
+    {
+      "id": "6a51d4ff3b30e25d2b328b9d",
+      "name": {
+        "es": "Liderazgo",
+        "en": "Leadership"
+      },
+      "icon": "flag",
+      "createdAt": "2026-07-11T05:30:39.924Z"
+    },
+    {
+      "id": "6a51d4f33b30e25d2b328b9a",
+      "name": {
+        "es": "Adaptabilidad",
+        "en": "Adaptability"
+      },
+      "icon": "refresh-cw",
+      "createdAt": "2026-07-11T05:30:27.024Z"
+    },
+    {
+      "id": "6a51d4e63b30e25d2b328b97",
+      "name": {
+        "es": "Proactividad",
+        "en": "Proactivity"
+      },
+      "icon": "zap",
+      "createdAt": "2026-07-11T05:30:14.964Z"
+    },
+    {
+      "id": "6a51d4d93b30e25d2b328b94",
+      "name": {
+        "es": "Trabajo en equipo",
+        "en": "Teamwork"
+      },
+      "icon": "users",
+      "createdAt": "2026-07-11T05:30:01.986Z"
+    },
+    {
+      "id": "6a51d4c63b30e25d2b328b91",
+      "name": {
+        "es": "Aprendizaje continuo",
+        "en": "Continuous learning"
+      },
+      "icon": "book-open",
+      "createdAt": "2026-07-11T05:29:42.392Z"
+    },
+    {
+      "id": "6a51d4b33b30e25d2b328b8e",
+      "name": {
+        "es": "Resolución de problemas",
+        "en": "Problem solving"
+      },
+      "icon": "puzzle",
+      "createdAt": "2026-07-11T05:29:23.321Z"
+    }
+  ],
+  "about": [
+    {
+      "id": "6b30498d1eae39237c8413bd",
+      "title": {
+        "es": "Full Stack Engineer · ABC Bilingual School",
+        "en": "Full Stack Engineer · ABC Bilingual School"
+      },
+      "description": {
+        "es": "Desarrollo full stack con .NET Core, React, SQL Server y Docker. Pruebas con xUnit, Vitest y Playwright (E2E).",
+        "en": "Full stack development with .NET Core, React, SQL Server and Docker. Testing with xUnit, Vitest and Playwright (E2E)."
+      },
+      "icon": "building-2",
+      "from": "2026-10-01",
+      "to": null,
+      "createdAt": "2026-12-26T23:13:00.000Z"
+    },
+    {
+      "id": "6b3049801eae39237c8413bc",
+      "title": {
+        "es": "Full Stack Developer (horas sociales) · Fundación Quintanilla Amaya",
+        "en": "Full Stack Developer (community service) · Fundación Quintanilla Amaya"
+      },
+      "description": {
+        "es": "Desarrollo Backend: Creación y escalado de una API robusta con NestJS bajo una arquitectura modular de 26 dominios, implementando autenticación JWT con control de acceso basado en roles (RBAC).\nInfraestructura y DevOps: Containerización de servicios con Docker, integración de Render para optimización/caché, y despliegue del frontend en Vercel conectado a una base de datos en Supabase.\nGestión de Proyecto: Trabajo bajo metodología Scrum para asegurar entregas continuas y alta calidad de código.",
+        "en": "Backend Development: Building and scaling a robust API with NestJS under a modular architecture of 26 domains, implementing JWT authentication with role-based access control (RBAC).\nInfrastructure and DevOps: Containerizing services with Docker, integrating Render for optimization/caching, and deploying the frontend on Vercel connected to a Supabase database.\nProject Management: Working under Scrum methodology to ensure continuous delivery and high code quality."
+      },
+      "icon": "heart-handshake",
+      "from": "2026-05-01",
+      "to": "2026-07-31",
+      "createdAt": "2026-12-26T23:12:00.000Z"
+    },
+    {
+      "id": "6b3049751eae39237c8413bb",
+      "title": {
+        "es": "Instructor de Programación Avanzada (Spring Boot) y Bases de Datos · UCA",
+        "en": "Advanced Programming (Spring Boot) and Databases Instructor · UCA"
+      },
+      "description": {
+        "es": "Impartí instrucción práctica de programación avanzada enseñando a escribir código limpio en Spring Boot y JPA, implementando desde cero sistemas de autenticación, control de acceso basado en roles (RBAC) y arquitectura de microservicios.\nGuié a los estudiantes paso a paso en el desarrollo y despliegue de software, enseñándoles a codear flujos de contenedorización con Docker, Kubernetes y CI/CD con GitHub Actions, además del diseño y consulta de bases de datos PostgreSQL desde nivel básico hasta avanzado.",
+        "en": "I gave hands-on advanced programming instruction, teaching how to write clean code in Spring Boot and JPA, implementing authentication, role-based access control (RBAC) and microservices architecture from scratch.\nI guided students step by step in developing and deploying software, teaching them to code containerization workflows with Docker, Kubernetes and CI/CD with GitHub Actions, as well as designing and querying PostgreSQL databases from basic to advanced level."
+      },
+      "icon": "graduation-cap",
+      "from": "2026-03-01",
+      "to": "2026-07-31",
+      "createdAt": "2026-12-26T23:11:00.000Z"
+    },
+    {
+      "id": "6b30492b1eae39237c8413ba",
+      "title": {
+        "es": "Web Developer · BetaCode",
+        "en": "Web Developer · BetaCode"
+      },
+      "description": {
+        "es": "Desarrollo continuo de soluciones web a medida para diversos clientes y productos de la empresa bajo metodologías ágiles.",
+        "en": "Continuous development of custom web solutions for various clients and company products under agile methodologies."
+      },
+      "icon": "briefcase-business",
+      "from": "2025-05-01",
+      "to": "2026-05-31",
+      "createdAt": "2026-12-26T23:10:00.000Z"
+    },
+    {
+      "id": "6b305ca082505669b3a11b48",
+      "title": {
+        "es": "Ingeniería Informática · UCA",
+        "en": "Computer Engineering · UCA"
+      },
+      "description": {
+        "es": "Carrera universitaria en la Universidad Centroamericana José Simeón Cañas (UCA).",
+        "en": "University degree at Universidad Centroamericana José Simeón Cañas (UCA)."
+      },
+      "icon": "book-open",
+      "from": "2022-01-01",
+      "to": null,
+      "createdAt": "2026-12-27T00:32:32.732Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "6b30bd92660a15e3bb2210f9",
+      "name": {
+        "es": "QA y Pruebas Automatizadas",
+        "en": "QA & Automated Testing"
+      },
+      "icon": "test-tube-diagonal",
+      "createdAt": "2026-12-26T22:07:00.000Z"
+    },
+    {
+      "id": "6b30cbd239161494d858dd04",
+      "name": {
+        "es": "Software a Medida",
+        "en": "Custom software"
+      },
+      "icon": "cog",
+      "createdAt": "2026-12-26T22:06:00.000Z"
+    },
+    {
+      "id": "6b3074cc85b756a19f900cb9",
+      "name": {
+        "es": "Integración de Sistemas",
+        "en": "Systems integration"
+      },
+      "icon": "workflow",
+      "createdAt": "2026-12-26T22:05:00.000Z"
+    },
+    {
+      "id": "6b30aec27b8e0732c23e7a1f",
+      "name": {
+        "es": "Desarrollo de APIs",
+        "en": "API development"
+      },
+      "icon": "code-xml",
+      "createdAt": "2026-12-26T22:04:00.000Z"
+    },
+    {
+      "id": "6b30f9642e68e6750ed6bb27",
+      "name": {
+        "es": "Soporte y Mantenimiento",
+        "en": "Support and maintenance"
+      },
+      "icon": "wrench",
+      "createdAt": "2026-12-26T22:03:00.000Z"
+    },
+    {
+      "id": "6b302f19bbfbcf5b7c43000c",
+      "name": {
+        "es": "SEO y Marketing Digital",
+        "en": "SEO and digital marketing"
+      },
+      "icon": "chart-line",
+      "createdAt": "2026-12-26T22:02:00.000Z"
+    },
+    {
+      "id": "6b30e1d4f6a05839c321b6fe",
+      "name": {
+        "es": "Desarrollo de E-commerce",
+        "en": "E-commerce development"
+      },
+      "icon": "shopping-cart",
+      "createdAt": "2026-12-26T22:01:00.000Z"
+    },
+    {
+      "id": "6b300958b4d0f57b74c97cc7",
+      "name": {
+        "es": "Desarrollo web",
+        "en": "Web development"
+      },
+      "icon": "laptop-minimal",
+      "createdAt": "2026-12-26T22:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "6b30538dbc75a9e32b5a7a00",
+      "name": {
+        "es": "Backend",
+        "en": "Backend"
+      },
+      "icon": "server",
+      "order": 1,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a01",
+      "name": {
+        "es": "Frontend",
+        "en": "Frontend"
+      },
+      "icon": "laptop",
+      "order": 2,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a02",
+      "name": {
+        "es": "Base de datos",
+        "en": "Databases"
+      },
+      "icon": "database",
+      "order": 3,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a03",
+      "name": {
+        "es": "Mensajería",
+        "en": "Messaging"
+      },
+      "icon": "messages-square",
+      "order": 4,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a04",
+      "name": {
+        "es": "DevOps",
+        "en": "DevOps"
+      },
+      "icon": "cloud",
+      "order": 5,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    },
+    {
+      "id": "6b30538dbc75a9e32b5a7a05",
+      "name": {
+        "es": "Testing",
+        "en": "Testing"
+      },
+      "icon": "test-tube-diagonal",
+      "order": 6,
+      "createdAt": "2026-12-26T23:59:00.000Z"
+    }
+  ]
+}

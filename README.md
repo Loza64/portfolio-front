@@ -1,59 +1,54 @@
-# Portfolio
+# Portafolio de Roberto Loza
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.7.
+Sitio personal hecho con React, TypeScript, Vite y Tailwind CSS. Lee su contenido de la API de
+[`portfolio-back`](https://github.com/Loza64/portfolio-back).
 
-## Development server
-
-To start a local development server, run:
-
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Comandos
 
 ```bash
-ng generate component component-name
+pnpm install
+cp .env.example .env
+pnpm dev            # desarrollo en http://localhost:4200 (API en http://localhost:4000)
+pnpm test           # pruebas
+pnpm lint           # tipos, ESLint y Prettier
+pnpm build          # actualiza la copia del contenido, revisa y compila en dist/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Arquitectura
+
+La misma del panel `react-dashboard-app`, sin sesión, permisos ni administración:
+
+| Carpeta | Contenido |
+| --- | --- |
+| `src/pages` | Rutas (generouted). Una sola página: `/`, `/skills`, `/projects`... abren su sección |
+| `src/features` | Secciones del sitio, cada una con sus componentes y estilos |
+| `src/components/ui` | Piezas reutilizables |
+| `src/api`, `src/sdk` | Servicios y cliente HTTP |
+| `src/hooks`, `src/context` | Consulta de datos, tema y sección activa |
+| `src/config` | Navegación, enlaces e iconos |
+| `src/i18n` | Textos de la interfaz en español e inglés |
+| `src/models`, `src/schemas` | Tipos y validación del formulario |
+
+## Qué editar
+
+- **Enlaces, foto y currículum:** `src/config/profile.ts`
+- **Textos de la interfaz:** `src/i18n/es.ts` y `src/i18n/en.ts`
+- **Iconos disponibles para la API:** `src/config/icons.ts`
+- **Colores de cada tema:** `src/styles/index.css`
+- **Proyectos, servicios, habilidades y experiencia:** en la API, con sus textos en ambos idiomas
+
+## Contenido de respaldo
+
+`src/data/snapshot.json` es una copia del contenido de la API. El sitio la muestra al instante y la
+conserva si la API no responde. `pnpm build` la actualiza; si la API está caída, deja la anterior.
+
+## API
+
+La dirección está en `VITE_API_SERVICE`, dentro de `.env`, que no se sube a Git:
 
 ```bash
-ng generate --help
+cp .env.example .env
 ```
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+En Vercel se define con el mismo nombre en Settings → Environment Variables. Sin ella la compilación
+falla. La API debe incluir el dominio del sitio en su variable `ORIGIN`.

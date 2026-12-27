@@ -1,0 +1,209 @@
+.form {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 8px 24px rgb(var(--shadow) / calc(0.5 * var(--shadow-strength)));
+}
+
+.form__titlebar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 34px;
+  padding: 0 12px;
+  background-color: var(--bg-raised);
+  border-bottom: 1px solid var(--border);
+}
+
+.form__filename {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  padding-right: 32px;
+}
+
+.form__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+}
+
+.form__row {
+  display: flex;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .form__row {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.field label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.field label .colon {
+  color: var(--blue);
+  margin-left: 1px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: normal;
+  resize: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--placeholder);
+}
+
+.field input:hover,
+.field textarea:hover {
+  border-color: var(--border-hover);
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--blue-soft);
+  background-color: var(--field-focus);
+}
+
+.field input.error,
+.field textarea.error {
+  border-color: var(--error);
+}
+
+.field input.error:focus,
+.field textarea.error:focus {
+  box-shadow: 0 0 0 3px var(--error-soft);
+}
+
+.field__error {
+  font-size: 0.75rem;
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.field__error::before {
+  content: '✕';
+  font-size: 0.7rem;
+}
+
+.form__submit {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  align-self: flex-start;
+  background-color: var(--blue-soft);
+  color: var(--blue);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 1px solid var(--blue-line);
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.form__submit:hover:not(:disabled) {
+  background-color: var(--blue);
+  color: var(--on-accent);
+}
+
+.form__submit:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.form__spinner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--blue-line);
+  border-top-color: var(--blue);
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.form__statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+  padding: 0 12px;
+  background-color: var(--bg-raised);
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.form__branch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form__diagnostics {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--error);
+}
+
+.form__diagnostics--clean {
+  color: var(--muted);
+}
+
+.form__diagnostics-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--error);
+}
+
+.form__diagnostics--clean .form__diagnostics-dot {
+  background-color: var(--green);
+  box-shadow: 0 0 6px var(--green);
+}
