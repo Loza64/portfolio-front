@@ -38,6 +38,22 @@
   white-space: nowrap;
 }
 
+@media (max-width: 480px) {
+  .tag-chip {
+    gap: 7px;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .tag-chip .icon-wrap {
+    width: 22px;
+    height: 22px;
+  }
+
+  .tag-chip .name {
+    font-size: 0.8rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .tag-chip {
     transition: none;

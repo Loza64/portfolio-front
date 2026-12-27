@@ -29,11 +29,12 @@
     <link rel="preconnect" href="https://res.cloudinary.com" />
 
     <script>
+      let theme
       try {
-        if (localStorage.getItem('theme') === 'light') {
-          document.documentElement.setAttribute('data-theme', 'light')
-        }
+        theme = localStorage.getItem('theme')
       } catch {}
+      theme ??= matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+      document.documentElement.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark')
     </script>
   </head>
   <body>

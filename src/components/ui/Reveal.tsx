@@ -30,7 +30,7 @@ export function Reveal({ from, className, children }: RevealProps) {
           setVisible(true)
         }
       },
-      { threshold: 0.15 }
+      { rootMargin: '0px 0px 80px 0px' }
     )
     observer.observe(ref.current)
     return () => observer.disconnect()

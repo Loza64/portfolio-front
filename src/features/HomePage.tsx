@@ -23,10 +23,10 @@ export default function HomePage({
   return (
     <>
       <Hero />
-      <SkillsSection />
-      <ServicesSection />
       <ProjectsSection />
+      <ServicesSection />
       <ExperienceSection />
+      <SkillsSection />
       <ContactSection />
     </>
   )

@@ -239,6 +239,22 @@ describe('contenido', () => {
     expect(card).toHaveTextContent('Web Developer · BetaCode')
   })
 
+  it('abre el detalle del proyecto con la descripción completa', async () => {
+    render(<App />)
+    await userEvent.click(
+      await screen.findByRole('button', { name: 'Ver detalle de YupiMaps' })
+    )
+    const dialog = screen.getByRole('dialog', { name: 'YupiMaps' })
+    const project = snapshot.projects.find(({ title }) => title === 'YupiMaps')
+    expect(
+      within(dialog).getByText(project!.description.es)
+    ).toBeInTheDocument()
+    await userEvent.click(
+      within(dialog).getByRole('button', { name: 'Cerrar' })
+    )
+    expect(screen.queryByRole('dialog')).toBeNull()
+  })
+
   it('muestra una sola vez el mes si empieza y termina en el mismo', async () => {
     vi.spyOn(aboutService, 'findAll').mockResolvedValue(
       page([{ ...snapshot.about[0], from: '2025-08-01', to: '2025-08-31' }])
@@ -305,8 +321,10 @@ describe('navegación', () => {
 })
 
 describe('tema', () => {
-  it('cambia entre oscuro y claro y lo recuerda', async () => {
+  it('cambia entre oscuro y claro y solo recuerda lo que se elige', async () => {
     render(<App />)
+    await screen.findByRole('button', { name: 'Cambiar a modo claro' })
+    expect(localStorage.getItem('theme')).toBeNull()
     await userEvent.click(
       await screen.findByRole('button', { name: 'Cambiar a modo claro' })
     )

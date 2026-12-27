@@ -7,7 +7,7 @@ export function SkillGrid({ skills }: { skills: TechnicalSkill[] }) {
   return (
     <div className={styles.list}>
       {skills.map((skill) => (
-        <Reveal key={skill.id} from="translateY(50px)">
+        <Reveal key={skill.id} from="translateY(16px)">
           <SkillCard skill={skill} />
         </Reveal>
       ))}

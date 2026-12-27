@@ -1,5 +1,4 @@
-import { BriefcaseBusiness, ExternalLink, ReceiptText } from 'lucide-react'
-import { FaGithub } from 'react-icons/fa6'
+import { BriefcaseBusiness, Maximize2, ReceiptText } from 'lucide-react'
 import { ImageWithBlurHash } from '@/components/ui/ImageWithBlurHash'
 import { Period } from '@/components/ui/Period'
 import { WindowDots } from '@/components/ui/WindowDots'
@@ -7,19 +6,18 @@ import { useLanguage } from '@/hooks/useLanguage'
 import type Project from '@/models/entities/Project'
 import { imageUrl } from '@/lib/cloudinary'
 import { cn } from '@/lib/utils'
+import { ProjectLinks } from './ProjectLinks'
+import { toFileName } from './toFileName'
 import styles from './ProjectCard.module.css'
 
-const toFileName = (title: string) =>
-  `${title
-    .trim()
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/\s+/g, '-')
-    .replace(/[^a-z0-9-]/g, '')}.tsx`
+interface ProjectCardProps {
+  project: Project
+  onOpen: () => void
+}
 
-export function ProjectCard({ project }: { project: Project }) {
+export function ProjectCard({ project, onOpen }: ProjectCardProps) {
   const { language, t } = useLanguage()
-  const { title, description, image, links, from, to, experience } = project
+  const { title, description, image, from, to, experience } = project
 
   return (
     <article className={styles.card}>
@@ -55,34 +53,19 @@ export function ProjectCard({ project }: { project: Project }) {
         )}
         <p className={styles.card__desc}>{description[language]}</p>
 
-        {(links.github || links.app) && (
-          <div className={styles.card__actions}>
-            {links.github && (
-              <a
-                className={styles.card__cmd}
-                href={links.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t.projects.codeOf(title)}
-              >
-                <FaGithub aria-hidden="true" />
-                <span>{t.projects.code}</span>
-              </a>
-            )}
-            {links.app && (
-              <a
-                className={cn(styles.card__cmd, styles['card__cmd--accent'])}
-                href={links.app}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t.projects.demoOf(title)}
-              >
-                <ExternalLink size={14} aria-hidden="true" />
-                <span>{t.projects.demo}</span>
-              </a>
-            )}
-          </div>
-        )}
+        <div className={styles.card__actions}>
+          <button
+            type="button"
+            className={cn(styles.card__cmd, styles.card__open)}
+            onClick={onOpen}
+            aria-label={t.projects.detailOf(title)}
+            aria-haspopup="dialog"
+          >
+            <Maximize2 size={14} aria-hidden="true" />
+            <span>{t.projects.detail}</span>
+          </button>
+          <ProjectLinks project={project} />
+        </div>
       </div>
     </article>
   )

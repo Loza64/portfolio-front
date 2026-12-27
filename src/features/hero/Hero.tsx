@@ -1,4 +1,5 @@
 import type { PointerEvent } from 'react'
+import { FileText } from 'lucide-react'
 import { Link } from 'react-router'
 import { profile, socialLinks } from '@/config/profile'
 import { sectionPath } from '@/config/navigation'
@@ -60,19 +61,18 @@ export default function Hero() {
           <div className={styles.actions}>
             <Link
               className={cn(styles.btn, styles['btn--primary'])}
+              to={sectionPath(SectionsEnum.CONTACT)}
+              onClick={() => scrollToSection(SectionsEnum.CONTACT)}
+            >
+              {t.hero.contact}
+            </Link>
+            <Link
+              className={styles.btn}
               to={sectionPath(SectionsEnum.PROJECTS)}
               onClick={() => scrollToSection(SectionsEnum.PROJECTS)}
             >
               {t.hero.projects}
             </Link>
-            <a
-              className={styles.btn}
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t.hero.resume}
-            </a>
 
             <span className={styles.social}>
               {[...socialLinks].reverse().map(({ label, href, icon: Icon }) => (
@@ -88,6 +88,16 @@ export default function Hero() {
               ))}
             </span>
           </div>
+
+          <a
+            className={styles.resume}
+            href={profile.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FileText size={16} aria-hidden="true" />
+            {t.hero.resume}
+          </a>
         </div>
 
         <CodeEditor />

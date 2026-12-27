@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { projectService } from '@/api'
 import { Reveal } from '@/components/ui/Reveal'
 import { Section } from '@/components/ui/Section'
@@ -7,10 +8,12 @@ import { SectionsEnum } from '@/enum/sections'
 import { useFindAll } from '@/hooks/core/useFindAll'
 import { useLanguage } from '@/hooks/useLanguage'
 import { ProjectCard } from './ProjectCard'
+import { ProjectDialog } from './ProjectDialog'
 import styles from './ProjectsSection.module.css'
 
 export default function ProjectsSection() {
   const { t } = useLanguage()
+  const [selectedId, setSelectedId] = useState<string>()
   const { data: projects } = useFindAll({
     service: projectService,
     queryKey: queryKeys.projects,
@@ -19,6 +22,8 @@ export default function ProjectsSection() {
   const oldestFirst = [...projects].sort((a, b) =>
     a.createdAt.localeCompare(b.createdAt)
   )
+
+  const selected = projects.find(({ id }) => id === selectedId)
 
   return (
     <Section
@@ -29,10 +34,20 @@ export default function ProjectsSection() {
       <div className={styles.list}>
         {oldestFirst.map((project) => (
           <Reveal key={project.id} from="translateY(-30px)">
-            <ProjectCard project={project} />
+            <ProjectCard
+              project={project}
+              onOpen={() => setSelectedId(project.id)}
+            />
           </Reveal>
         ))}
       </div>
+
+      {selected && (
+        <ProjectDialog
+          project={selected}
+          onClose={() => setSelectedId(undefined)}
+        />
+      )}
     </Section>
   )
 }

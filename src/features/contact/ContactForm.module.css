@@ -28,20 +28,20 @@
 .form__body {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  padding: 1.5rem;
+  gap: 1rem;
+  padding: 1.25rem;
 }
 
 .form__row {
   display: flex;
-  gap: 1.25rem;
+  gap: 1rem;
   width: 100%;
 }
 
 @media (max-width: 480px) {
   .form__row {
     flex-direction: column;
-    gap: 1.25rem;
+    gap: 1rem;
   }
 }
 

@@ -10,7 +10,7 @@
   grid-template-columns: var(--date-col) var(--node) minmax(0, 1fr);
   grid-template-areas: 'date node body';
   column-gap: var(--gap);
-  padding-bottom: 1.5rem;
+  padding-bottom: 1rem;
 }
 
 .entry::before {
@@ -65,7 +65,7 @@
 .content {
   grid-area: body;
   min-width: 0;
-  padding: 1.1rem 1.25rem 1rem;
+  padding: 0.85rem 1.1rem;
   background: var(--bg-raised);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -78,7 +78,7 @@
 }
 
 .content h3 {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.35rem;
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.35;
@@ -156,7 +156,7 @@
 .more {
   display: flex;
   justify-content: center;
-  margin-top: 2rem;
+  margin-top: 1.25rem;
 }
 
 .more__btn {
@@ -212,7 +212,7 @@
   }
 
   .content {
-    padding: 1rem;
+    padding: 0.8rem 0.9rem;
   }
 
   .more__btn {

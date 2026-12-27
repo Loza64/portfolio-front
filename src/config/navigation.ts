@@ -16,10 +16,10 @@ interface NavigationItem {
 
 export const navigation: NavigationItem[] = [
   { id: SectionsEnum.HOME, icon: House },
-  { id: SectionsEnum.SKILLS, icon: CodeXml },
-  { id: SectionsEnum.SERVICES, icon: Briefcase },
   { id: SectionsEnum.PROJECTS, icon: FolderOpen },
+  { id: SectionsEnum.SERVICES, icon: Briefcase },
   { id: SectionsEnum.ABOUT, icon: Activity },
+  { id: SectionsEnum.SKILLS, icon: CodeXml },
   { id: SectionsEnum.CONTACT, icon: Mail },
 ]
 
