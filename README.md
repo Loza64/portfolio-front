@@ -14,6 +14,19 @@ pnpm lint           # tipos, ESLint y Prettier
 pnpm build          # actualiza la copia del contenido, revisa y compila en dist/
 ```
 
+## Docker
+
+Con `VITE_API_SERVICE` definida en `.env`:
+
+```bash
+docker compose up -d --build   # http://localhost:4200
+docker compose logs -f
+docker compose down
+```
+
+La URL de la API queda fija al construir: si la cambias, repite el primer comando. Debe ser una dirección que abra el
+navegador (`http://localhost:4000`), no el nombre de otro contenedor.
+
 ## Arquitectura
 
 La misma del panel `react-dashboard-app`, sin sesión, permisos ni administración:

@@ -2,9 +2,9 @@ import type { Dictionary } from './es'
 
 export const en: Dictionary = {
   meta: {
-    title: 'Roberto Loza · Full Stack Developer in El Salvador',
+    title: 'Roberto Loza · Full Stack Engineer in El Salvador',
     description:
-      'Full Stack Developer in El Salvador. I design, build and deploy web applications, APIs and custom systems with React, Angular, Node.js and Java.',
+      'Full Stack Engineer in El Salvador. I design, build and deploy web applications, APIs and custom systems with React, Angular, Node.js and Java.',
   },
   nav: {
     label: 'Main navigation',
@@ -20,7 +20,7 @@ export const en: Dictionary = {
     toDark: 'Switch to dark mode',
   },
   hero: {
-    role: 'Full Stack Developer · El Salvador',
+    role: 'Full Stack Engineer · El Salvador',
     available: 'Available for projects',
     title: 'I build complete applications,',
     titleMuted: 'from design to backend.',

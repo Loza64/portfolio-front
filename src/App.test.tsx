@@ -377,6 +377,7 @@ describe('formulario de contacto', () => {
     await waitFor(() => expect(create).toHaveBeenCalledOnce())
     expect(create.mock.calls[0][0]).toMatchObject({
       message: '¿Cuánto cuesta una web? ¡Gracias!',
+      language: 'es',
     })
     expect(
       await screen.findByText('Mensaje enviado correctamente')

@@ -1,8 +1,8 @@
 export const es = {
   meta: {
-    title: 'Roberto Loza · Desarrollador Full Stack en El Salvador',
+    title: 'Roberto Loza · Full Stack Engineer en El Salvador',
     description:
-      'Desarrollador Full Stack en El Salvador. Diseño, desarrollo y despliego aplicaciones web, APIs y sistemas a medida con React, Angular, Node.js y Java.',
+      'Full Stack Engineer en El Salvador. Diseño, desarrollo y despliego aplicaciones web, APIs y sistemas a medida con React, Angular, Node.js y Java.',
   },
   nav: {
     label: 'Navegación principal',
@@ -18,7 +18,7 @@ export const es = {
     toDark: 'Cambiar a modo oscuro',
   },
   hero: {
-    role: 'Desarrollador Full Stack · El Salvador',
+    role: 'Full Stack Engineer · El Salvador',
     available: 'Disponible para proyectos',
     title: 'Construyo aplicaciones completas,',
     titleMuted: 'del diseño al backend.',

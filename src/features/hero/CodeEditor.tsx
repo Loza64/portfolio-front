@@ -24,7 +24,7 @@ const code: Token[][] = [
     ' dev',
     [':', 'o'],
     ' ',
-    ['Developer', 't'],
+    ['Engineer', 't'],
     ' ',
     ['=', 'o'],
     ' {',
@@ -63,7 +63,7 @@ export function CodeEditor() {
     <div className={styles.editor} role="img" aria-label={t.hero.code}>
       <div className={styles.editor__bar} aria-hidden="true">
         <WindowDots />
-        <span className={styles.tab}>developer.ts</span>
+        <span className={styles.tab}>engineer.ts</span>
       </div>
 
       <div className={styles.editor__code} aria-hidden="true">

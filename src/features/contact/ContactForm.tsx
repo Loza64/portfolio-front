@@ -62,7 +62,7 @@ function SendError({ reason, linkText, message }: SendErrorProps) {
 }
 
 export default function ContactForm() {
-  const { t } = useLanguage()
+  const { language, t } = useLanguage()
   const {
     register,
     handleSubmit,
@@ -74,7 +74,8 @@ export default function ContactForm() {
   })
 
   const { mutate, isPending } = useMutation({
-    mutationFn: (values: MessageFormValues) => messageService.create(values),
+    mutationFn: (values: MessageFormValues) =>
+      messageService.create({ ...values, language }),
     onSuccess: () => {
       toast.success(t.contact.sent)
       reset()
