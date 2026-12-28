@@ -7,6 +7,7 @@ import type Project from '@/models/entities/Project'
 import { imageUrl } from '@/lib/cloudinary'
 import { cn } from '@/lib/utils'
 import { ProjectLinks } from './ProjectLinks'
+import { ProjectTechnologies } from './ProjectTechnologies'
 import { toFileName } from './toFileName'
 import styles from './ProjectCard.module.css'
 
@@ -17,7 +18,8 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project, onOpen }: ProjectCardProps) {
   const { language, t } = useLanguage()
-  const { title, description, image, from, to, experience } = project
+  const { title, description, image, from, to, experience, technologies } =
+    project
 
   return (
     <article className={styles.card}>
@@ -52,6 +54,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
           </p>
         )}
         <p className={styles.card__desc}>{description[language]}</p>
+        <ProjectTechnologies technologies={technologies} compact />
 
         <div className={styles.card__actions}>
           <button

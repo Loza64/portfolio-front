@@ -7,6 +7,7 @@ import { useLanguage } from '@/hooks/useLanguage'
 import type Project from '@/models/entities/Project'
 import { imageUrl } from '@/lib/cloudinary'
 import { ProjectLinks } from './ProjectLinks'
+import { ProjectTechnologies } from './ProjectTechnologies'
 import { toFileName } from './toFileName'
 import styles from './ProjectDialog.module.css'
 
@@ -82,6 +83,7 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
               )}
             </div>
             <p className={styles.desc}>{description[language]}</p>
+            <ProjectTechnologies technologies={project.technologies} />
             {(links.github || links.app) && (
               <div className={styles.actions}>
                 <ProjectLinks project={project} />

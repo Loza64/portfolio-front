@@ -51,6 +51,7 @@ export const es = {
     demo: 'Ver demo',
     detail: 'Ver detalle',
     close: 'Cerrar',
+    technologies: 'Tecnologías',
     screenshotOf: (title: string) => `Captura de ${title}`,
     codeOf: (title: string) => `Ver código fuente de ${title}`,
     demoOf: (title: string) => `Ver demo de ${title}`,

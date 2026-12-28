@@ -53,6 +53,7 @@ export const en: Dictionary = {
     demo: 'View demo',
     detail: 'View details',
     close: 'Close',
+    technologies: 'Technologies',
     screenshotOf: (title) => `Screenshot of ${title}`,
     codeOf: (title) => `View the source code of ${title}`,
     demoOf: (title) => `View the demo of ${title}`,

@@ -46,6 +46,158 @@
           "en": "Web Developer · BetaCode"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a22",
+          "name": "React",
+          "image": {
+            "id": "6b30577570e520cedcf0ed37",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "react.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 44799,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:29.069Z",
+            "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a26",
+          "name": "Strapi",
+          "image": {
+            "id": "6b30572b70e520cedcf0ed31",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "strapi.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 65401,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:15.571Z",
+            "blurhash": "LC4~E?lpV[kskrfzf7j@VrfVZ~bJ",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330151/PORTFOLIO/strapi_udgmld.png"
+          }
+        },
+        {
+          "id": "6b30538ebc75a9e32b5a7a2c",
+          "name": "Node.js",
+          "image": {
+            "id": "6b30572670e520cedcf0ed2e",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "nodejs.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 40600,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:10.599Z",
+            "blurhash": "LB4#h1lWQ8jik=k8afbEQ8Z^VVaS",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330146/PORTFOLIO/nodejs_hmyr7g.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a25",
+          "name": "WebSockets",
+          "image": {
+            "id": "6b30572c70e520cedcf0ed32",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "websockets.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 37138,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330153/PORTFOLIO/websockets_hyxsev.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:16.607Z",
+            "blurhash": "L83_%blWZgkZkZavaxk=o?j5Uui;",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330153/PORTFOLIO/websockets_hyxsev.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:05.000Z"
     },
     {
@@ -94,6 +246,98 @@
           "en": "Web Developer · BetaCode"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a20",
+          "name": "Vue.js",
+          "image": {
+            "id": "6b30577b70e520cedcf0ed3c",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "vuejs.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 35345,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330232/PORTFOLIO/vuejs_r6rkrc.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:35.482Z",
+            "blurhash": "LM3eQ1kfU]jMuPf^kXkDZ~fOk=k7",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330232/PORTFOLIO/vuejs_r6rkrc.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a26",
+          "name": "Strapi",
+          "image": {
+            "id": "6b30572b70e520cedcf0ed31",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "strapi.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 65401,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:15.571Z",
+            "blurhash": "LC4~E?lpV[kskrfzf7j@VrfVZ~bJ",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330151/PORTFOLIO/strapi_udgmld.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:04.000Z"
     },
     {
@@ -142,6 +386,128 @@
           "en": "Web Developer · BetaCode"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a22",
+          "name": "React",
+          "image": {
+            "id": "6b30577570e520cedcf0ed37",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "react.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 44799,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:29.069Z",
+            "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a23",
+          "name": "TypeScript",
+          "image": {
+            "id": "6b30577a70e520cedcf0ed3b",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "typescript.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 64887,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330230/PORTFOLIO/typescript_xoj4az.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:34.253Z",
+            "blurhash": "LB4=qGlpa1k?pdffaef9Z~akaKe=",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330230/PORTFOLIO/typescript_xoj4az.png"
+          }
+        },
+        {
+          "id": "6b30538ebc75a9e32b5a7a2c",
+          "name": "Node.js",
+          "image": {
+            "id": "6b30572670e520cedcf0ed2e",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "nodejs.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 40600,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330146/PORTFOLIO/nodejs_hmyr7g.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:10.599Z",
+            "blurhash": "LB4#h1lWQ8jik=k8afbEQ8Z^VVaS",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330146/PORTFOLIO/nodejs_hmyr7g.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:03.000Z"
     },
     {
@@ -190,6 +556,98 @@
           "en": "Web Developer · BetaCode"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a22",
+          "name": "React",
+          "image": {
+            "id": "6b30577570e520cedcf0ed37",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "react.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 44799,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:29.069Z",
+            "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a26",
+          "name": "Strapi",
+          "image": {
+            "id": "6b30572b70e520cedcf0ed31",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "strapi.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 65401,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:15.571Z",
+            "blurhash": "LC4~E?lpV[kskrfzf7j@VrfVZ~bJ",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330151/PORTFOLIO/strapi_udgmld.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:02.000Z"
     },
     {
@@ -238,6 +696,98 @@
           "en": "Web Developer · BetaCode"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a22",
+          "name": "React",
+          "image": {
+            "id": "6b30577570e520cedcf0ed37",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "react.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 44799,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:29.069Z",
+            "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a26",
+          "name": "Strapi",
+          "image": {
+            "id": "6b30572b70e520cedcf0ed31",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330151/PORTFOLIO/strapi_udgmld.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "strapi.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 65401,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330151/PORTFOLIO/strapi_udgmld.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:15.571Z",
+            "blurhash": "LC4~E?lpV[kskrfzf7j@VrfVZ~bJ",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330151/PORTFOLIO/strapi_udgmld.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:01.000Z"
     },
     {
@@ -286,6 +836,128 @@
           "en": "Full Stack Developer (community service) · Fundación Quintanilla Amaya"
         }
       },
+      "technologies": [
+        {
+          "id": "6b30538dbc75a9e32b5a7a22",
+          "name": "React",
+          "image": {
+            "id": "6b30577570e520cedcf0ed37",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330225/PORTFOLIO/react_yitmfe.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "react.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 44799,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330225/PORTFOLIO/react_yitmfe.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:29.069Z",
+            "blurhash": "LC3.9gk^Q8apgLaxe.kVUbeeVqaR",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330225/PORTFOLIO/react_yitmfe.png"
+          }
+        },
+        {
+          "id": "6b30538ebc75a9e32b5a7a2d",
+          "name": "NestJS",
+          "image": {
+            "id": "6b30572470e520cedcf0ed2d",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "nestjs.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 50664,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330144/PORTFOLIO/nestjs_ou0olt.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:09:08.392Z",
+            "blurhash": "LE4E{BW|Q8o,l7o|k7btQRjPaHkY",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330144/PORTFOLIO/nestjs_ou0olt.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a1e",
+          "name": "PostgreSQL",
+          "image": {
+            "id": "6b30577370e520cedcf0ed36",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "postgresql.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38284,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330224/PORTFOLIO/postgresql_ptlsm6.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:10:27.614Z",
+            "blurhash": "LC3_%ecJVDjOuPkzkraJZ3ebZ$kW",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330224/PORTFOLIO/postgresql_ptlsm6.png"
+          }
+        },
+        {
+          "id": "6b30538dbc75a9e32b5a7a12",
+          "name": "Docker",
+          "image": {
+            "id": "6b3057a970e520cedcf0ed3d",
+            "url": "http://res.cloudinary.com/loza-dev/image/upload/v1798330278/PORTFOLIO/docker_jwwryh.png",
+            "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/v1798330278/PORTFOLIO/docker_jwwryh.png",
+            "resourceType": "image",
+            "format": "png",
+            "originalFilename": "docker.png",
+            "width": 256,
+            "height": 256,
+            "bytes": 38620,
+            "tags": [
+              "proyectos",
+              "portada"
+            ],
+            "eager": [
+              {
+                "url": "http://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330278/PORTFOLIO/docker_jwwryh.png",
+                "secureUrl": "https://res.cloudinary.com/loza-dev/image/upload/c_fill,g_auto,h_400,w_400/v1798330278/PORTFOLIO/docker_jwwryh.png",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "createdAt": "2026-12-27T00:11:21.341Z",
+            "blurhash": "LA3xbZp|Q8eKa7Z~a%f4L#ZwkYaH",
+            "placeholderUrl": "https://res.cloudinary.com/loza-dev/image/upload/w_40,e_blur:1000,q_auto:low,f_auto/v1798330278/PORTFOLIO/docker_jwwryh.png"
+          }
+        }
+      ],
       "createdAt": "2026-12-26T23:39:00.000Z"
     }
   ],

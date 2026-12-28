@@ -252,6 +252,11 @@ describe('contenido', () => {
     expect(
       within(dialog).getByText(project!.description.es)
     ).toBeInTheDocument()
+    expect(
+      within(within(dialog).getByRole('list', { name: 'Tecnologías' }))
+        .getAllByRole('listitem')
+        .map((item) => item.textContent)
+    ).toEqual(['React', 'Strapi', 'PostgreSQL'])
     await userEvent.click(
       within(dialog).getByRole('button', { name: 'Cerrar' })
     )

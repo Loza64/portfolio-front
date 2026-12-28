@@ -9,6 +9,7 @@ export default interface Project extends BaseEntity {
   from: string
   to: string | null
   experience?: { id: string; title: LocalizedText } | null
+  technologies?: { id: string; name: string; image: Upload | null }[]
   links: {
     github?: string | null
     app?: string | null
