@@ -2654,42 +2654,6 @@
       "createdAt": "2026-12-27T00:32:32.762Z"
     },
     {
-      "id": "6a5286111d90421e985acc8f",
-      "name": {
-        "es": "Ética de trabajo",
-        "en": "Work ethic"
-      },
-      "icon": "handshake",
-      "createdAt": "2026-07-11T18:06:09.344Z"
-    },
-    {
-      "id": "6a5285e91d90421e985acc88",
-      "name": {
-        "es": "Curiosidad técnica",
-        "en": "Technical curiosity"
-      },
-      "icon": "search",
-      "createdAt": "2026-07-11T18:05:29.877Z"
-    },
-    {
-      "id": "6a5285b71d90421e985acc81",
-      "name": {
-        "es": "Mentalidad de mejora continua",
-        "en": "Continuous improvement mindset"
-      },
-      "icon": "chart-line",
-      "createdAt": "2026-07-11T18:04:39.743Z"
-    },
-    {
-      "id": "6a5285961d90421e985acc7a",
-      "name": {
-        "es": "Resiliencia",
-        "en": "Resilience"
-      },
-      "icon": "shield-check",
-      "createdAt": "2026-07-11T18:04:06.210Z"
-    },
-    {
       "id": "6a52855c1d90421e985acc73",
       "name": {
         "es": "Comunicación efectiva",
@@ -2697,33 +2661,6 @@
       },
       "icon": "messages-square",
       "createdAt": "2026-07-11T18:03:08.765Z"
-    },
-    {
-      "id": "6a51d4ff3b30e25d2b328b9d",
-      "name": {
-        "es": "Liderazgo",
-        "en": "Leadership"
-      },
-      "icon": "flag",
-      "createdAt": "2026-07-11T05:30:39.924Z"
-    },
-    {
-      "id": "6a51d4f33b30e25d2b328b9a",
-      "name": {
-        "es": "Adaptabilidad",
-        "en": "Adaptability"
-      },
-      "icon": "refresh-cw",
-      "createdAt": "2026-07-11T05:30:27.024Z"
-    },
-    {
-      "id": "6a51d4e63b30e25d2b328b97",
-      "name": {
-        "es": "Proactividad",
-        "en": "Proactivity"
-      },
-      "icon": "zap",
-      "createdAt": "2026-07-11T05:30:14.964Z"
     },
     {
       "id": "6a51d4d93b30e25d2b328b94",

@@ -354,14 +354,14 @@ describe('idioma', () => {
     const experience = await section('Experience')
     expect(document.documentElement).toHaveAttribute('lang', 'en')
     expect(localStorage.getItem('language')).toBe('en')
-    expect(screen.getByText('Work ethic')).toBeInTheDocument()
-    expect(screen.queryByText('Ética de trabajo')).toBeNull()
+    expect(screen.getByText('Teamwork')).toBeInTheDocument()
+    expect(screen.queryByText('Trabajo en equipo')).toBeNull()
     expect(within(experience).getAllByText('Present')[0]).toBeInTheDocument()
 
     await userEvent.click(
       screen.getByRole('button', { name: 'Cambiar a español' })
     )
-    expect(screen.getByText('Ética de trabajo')).toBeInTheDocument()
+    expect(screen.getByText('Trabajo en equipo')).toBeInTheDocument()
   })
 })
 
