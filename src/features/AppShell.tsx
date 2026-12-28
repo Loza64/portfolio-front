@@ -1,12 +1,9 @@
 import { Outlet } from 'react-router'
-import { ToastContainer } from 'react-toastify'
 import { Navbar } from '@/components/ui/Navbar'
 import { profile } from '@/config/profile'
 import { useLanguage } from '@/hooks/useLanguage'
-import { useTheme } from '@/hooks/useTheme'
 
 export default function AppShell() {
-  const { theme } = useTheme()
   const { t } = useLanguage()
 
   return (
@@ -37,7 +34,6 @@ export default function AppShell() {
           <span>{t.footer}</span>
         </div>
       </footer>
-      <ToastContainer position="top-center" theme={theme} />
     </>
   )
 }

@@ -1,9 +1,11 @@
+import { lazy, Suspense } from 'react'
 import { socialLinks } from '@/config/profile'
 import { SectionsEnum } from '@/enum/sections'
 import { useLanguage } from '@/hooks/useLanguage'
 import { cn } from '@/lib/utils'
-import ContactForm from './ContactForm'
 import styles from './ContactSection.module.css'
+
+const ContactForm = lazy(() => import('./ContactForm'))
 
 export default function ContactSection() {
   const { t } = useLanguage()
@@ -33,7 +35,11 @@ export default function ContactSection() {
           </ul>
         </div>
 
-        <ContactForm />
+        <Suspense
+          fallback={<div className={styles.placeholder} aria-hidden="true" />}
+        >
+          <ContactForm />
+        </Suspense>
       </div>
     </section>
   )

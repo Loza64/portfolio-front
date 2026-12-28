@@ -11,6 +11,13 @@
   }
 }
 
+.placeholder {
+  min-height: 31.75rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
 .contact__text {
   margin: 1rem 0 0;
   max-width: 30rem;
@@ -60,5 +67,11 @@
     flex-flow: row wrap;
     gap: 0.25rem 1.5rem;
     margin-top: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .placeholder {
+    min-height: 44.25rem;
   }
 }
