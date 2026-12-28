@@ -28,13 +28,16 @@ export default function ServicesSection() {
       lead={t.services.lead}
     >
       <div className={styles.list}>
-        {oldestFirst.map(({ id, name, icon }) => (
+        {oldestFirst.map(({ id, name, description, icon }) => (
           <Reveal key={id} from="translateX(-20px)">
             <article className={styles.item}>
               <span className={styles['icon-box']}>
                 {createElement(getIcon(icon), { 'aria-hidden': true })}
               </span>
-              <h3>{name[language]}</h3>
+              <div>
+                <h3>{name[language]}</h3>
+                {description && <p>{description[language]}</p>}
+              </div>
             </article>
           </Reveal>
         ))}

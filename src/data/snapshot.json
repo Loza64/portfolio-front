@@ -2165,6 +2165,10 @@
         "es": "QA y Pruebas Automatizadas",
         "en": "QA & Automated Testing"
       },
+      "description": {
+        "es": "Pruebo tu sistema para encontrar fallas antes que tus clientes.",
+        "en": "I test your system to find problems before your customers do."
+      },
       "icon": "test-tube-diagonal",
       "createdAt": "2026-12-26T22:07:00.000Z"
     },
@@ -2173,6 +2177,10 @@
       "name": {
         "es": "Software a Medida",
         "en": "Custom software"
+      },
+      "description": {
+        "es": "Un sistema hecho para la forma en que trabaja tu negocio.",
+        "en": "A system built around the way your business works."
       },
       "icon": "cog",
       "createdAt": "2026-12-26T22:06:00.000Z"
@@ -2183,6 +2191,10 @@
         "es": "Integración de Sistemas",
         "en": "Systems integration"
       },
+      "description": {
+        "es": "Conecto tus sistemas entre sí para que no copies datos a mano.",
+        "en": "I connect your systems so you don't have to copy data by hand."
+      },
       "icon": "workflow",
       "createdAt": "2026-12-26T22:05:00.000Z"
     },
@@ -2191,6 +2203,10 @@
       "name": {
         "es": "Desarrollo de APIs",
         "en": "API development"
+      },
+      "description": {
+        "es": "El motor que conecta tu web, tu app y tus datos de forma segura.",
+        "en": "The engine that securely connects your website, app and data."
       },
       "icon": "code-xml",
       "createdAt": "2026-12-26T22:04:00.000Z"
@@ -2201,6 +2217,10 @@
         "es": "Soporte y Mantenimiento",
         "en": "Support and maintenance"
       },
+      "description": {
+        "es": "Corrijo errores, actualizo y mejoro la aplicación que ya tienes.",
+        "en": "I fix bugs, update and improve the application you already have."
+      },
       "icon": "wrench",
       "createdAt": "2026-12-26T22:03:00.000Z"
     },
@@ -2209,6 +2229,10 @@
       "name": {
         "es": "SEO y Marketing Digital",
         "en": "SEO and digital marketing"
+      },
+      "description": {
+        "es": "Ayudo a que tu negocio aparezca en Google y llegue a más clientes.",
+        "en": "I help your business show up on Google and reach more customers."
       },
       "icon": "chart-line",
       "createdAt": "2026-12-26T22:02:00.000Z"
@@ -2219,6 +2243,10 @@
         "es": "Desarrollo de E-commerce",
         "en": "E-commerce development"
       },
+      "description": {
+        "es": "Tu tienda en línea con catálogo, carrito y pagos, lista para vender.",
+        "en": "Your online store with catalog, cart and payments, ready to sell."
+      },
       "icon": "shopping-cart",
       "createdAt": "2026-12-26T22:01:00.000Z"
     },
@@ -2227,6 +2255,10 @@
       "name": {
         "es": "Desarrollo web",
         "en": "Web development"
+      },
+      "description": {
+        "es": "Sitios y sistemas web rápidos, que se ven bien en computadora y celular.",
+        "en": "Fast websites and web apps that look great on desktop and mobile."
       },
       "icon": "laptop-minimal",
       "createdAt": "2026-12-26T22:00:00.000Z"

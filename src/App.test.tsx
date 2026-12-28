@@ -74,16 +74,19 @@ describe('contenido', () => {
           ...snapshot.services[0],
           id: 'nuevo',
           name: { es: 'Consultoría', en: 'Consulting' },
+          description: { es: 'Te asesoro', en: 'I advise you' },
         },
       ])
     )
     render(<App />)
     expect(await screen.findByText('Consultoría')).toBeInTheDocument()
+    expect(screen.getByText('Te asesoro')).toBeInTheDocument()
     expect(screen.queryByText('Desarrollo web')).toBeNull()
     await userEvent.click(
       screen.getByRole('button', { name: 'Switch to English' })
     )
     expect(screen.getByText('Consulting')).toBeInTheDocument()
+    expect(screen.getByText('I advise you')).toBeInTheDocument()
   })
 
   it('pide todas las entradas con los parámetros del SDK', async () => {
